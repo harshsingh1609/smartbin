@@ -1,57 +1,31 @@
-.about {
-  background: white;
-  position: relative;
+.about-section {
+  padding: 100px 20px;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .about-content {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 80px;
+  gap: 60px;
   align-items: center;
-  margin-bottom: 100px;
+  margin-bottom: 70px;
 }
 
-.about-text {
-  padding-right: 40px;
+.about-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #222;
 }
 
-.about-description p {
-  font-size: 1.1rem;
-  line-height: 1.8;
+.about-text p {
+  margin-bottom: 20px;
   color: #555;
-  margin-bottom: 25px;
-}
-
-.about-features {
-  margin-top: 40px;
-}
-
-.about-features h3 {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #2c3e50;
-  margin-bottom: 25px;
-}
-
-.features-list {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.features-list li {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  margin-bottom: 15px;
-  color: #555;
-  font-size: 1rem;
-}
-
-.feature-icon {
-  color: #2ECC71;
-  font-size: 1.2rem;
-  flex-shrink: 0;
+  line-height: 1.6;
 }
 
 .about-image {
@@ -60,287 +34,85 @@
 
 .image-container {
   position: relative;
-  height: 500px;
-}
-
-.main-image {
   width: 100%;
-  height: 100%;
-  border-radius: 20px;
+  height: 450px;
+  border-radius: 12px;
   overflow: hidden;
-  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
-  position: relative;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
 }
 
-.image-placeholder {
+.image-container img {
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, #2ECC71, #27AE60);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  text-align: center;
-}
-
-.placeholder-icon {
-  font-size: 4rem;
-  margin-bottom: 20px;
-  opacity: 0.8;
-}
-
-.image-placeholder span {
-  font-size: 1.2rem;
-  font-weight: 600;
-}
-
-.floating-cards {
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  pointer-events: none;
+  object-fit: cover;
 }
 
 .floating-card {
   position: absolute;
-  background: white;
-  border-radius: 15px;
-  padding: 20px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
-  display: flex;
-  align-items: center;
-  gap: 15px;
-  min-width: 150px;
-}
-
-.card-1 {
-  top: 20%;
-  right: -20px;
-}
-
-.card-2 {
-  bottom: 20%;
-  left: -20px;
-}
-
-.card-icon {
-  width: 40px;
-  height: 40px;
-  background: linear-gradient(135deg, #2ECC71, #27AE60);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: white;
-  font-size: 1.2rem;
-  flex-shrink: 0;
-}
-
-.card-content h4 {
-  font-size: 1rem;
-  font-weight: 700;
-  color: #2c3e50;
-  margin: 0 0 5px 0;
-}
-
-.card-content p {
-  font-size: 0.9rem;
-  color: #7f8c8d;
-  margin: 0;
-}
-
-.values-section {
-  margin-bottom: 80px;
-}
-
-.values-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 30px;
-}
-
-.value-card {
-  background: #f8f9fa;
-  border-radius: 20px;
-  padding: 40px 30px;
-  text-align: center;
-  transition: all 0.3s ease;
-  position: relative;
-  overflow: hidden;
-}
-
-.value-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 4px;
-  background: linear-gradient(135deg, #2ECC71, #27AE60);
-  transform: scaleX(0);
+  background: #fff;
+  padding: 15px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 200px;
   transition: transform 0.3s ease;
 }
 
-.value-card:hover::before {
-  transform: scaleX(1);
+.floating-card:hover {
+  transform: translateY(-5px);
 }
 
-.value-card:hover {
-  background: white;
-  box-shadow: 0 20px 50px rgba(46, 204, 113, 0.15);
+.card-1 {
+  top: 15%;
+  right: 10px;
 }
 
-.value-icon {
-  width: 80px;
-  height: 80px;
-  background: linear-gradient(135deg, #2ECC71, #27AE60);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  margin: 0 auto 25px;
-  font-size: 2rem;
-  color: white;
-  transition: all 0.3s ease;
-}
-
-.value-card h3 {
-  font-size: 1.3rem;
-  font-weight: 700;
-  color: #2c3e50;
-  margin-bottom: 15px;
-}
-
-.value-card p {
-  color: #7f8c8d;
-  line-height: 1.6;
-  font-size: 0.95rem;
-}
-
-.achievements-section {
-  background: linear-gradient(135deg, #2c3e50, #34495e);
-  border-radius: 20px;
-  padding: 60px 40px;
-  color: white;
+.card-2 {
+  bottom: 15%;
+  left: 10px;
 }
 
 .achievements-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 40px;
-}
-
-.achievement-item {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px;
   text-align: center;
-  padding: 30px 20px;
-  border-radius: 15px;
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.2);
-  transition: all 0.3s ease;
-}
-
-.achievement-item:hover {
-  background: rgba(46, 204, 113, 0.2);
-  transform: translateY(-5px);
 }
 
 .achievement-item h3 {
-  font-size: 3rem;
-  font-weight: 800;
-  color: #2ECC71;
-  margin: 0 0 10px 0;
-  line-height: 1;
+  font-size: 2.5rem;
+  color: #2a9d8f;
+  margin-bottom: 5px;
+  font-weight: bold;
 }
 
 .achievement-item p {
-  font-size: 1.1rem;
-  font-weight: 500;
-  color: rgba(255, 255, 255, 0.9);
-  margin: 0;
+  color: #444;
+  font-size: 1rem;
 }
 
-/* Responsive Design */
-@media (max-width: 1024px) {
-  .about-content {
-    gap: 60px;
-  }
-  
-  .about-text {
-    padding-right: 20px;
-  }
-  
-  .image-container {
-    height: 400px;
-  }
-}
-
-@media (max-width: 768px) {
+/* Responsive */
+@media (max-width: 992px) {
   .about-content {
     grid-template-columns: 1fr;
     gap: 40px;
-    text-align: center;
   }
-  
-  .about-text {
-    padding-right: 0;
-  }
-  
+
   .image-container {
-    height: 300px;
+    height: 350px;
   }
-  
+
   .floating-card {
-    display: none;
-  }
-  
-  .values-grid {
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 20px;
-  }
-  
-  .value-card {
-    padding: 30px 20px;
-  }
-  
-  .achievements-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-  }
-  
-  .achievements-section {
-    padding: 40px 20px;
+    width: 160px;
+    padding: 12px 15px;
   }
 }
 
-@media (max-width: 480px) {
-  .about-description p {
-    font-size: 1rem;
+@media (max-width: 600px) {
+  .about-text h2 {
+    font-size: 2rem;
   }
-  
-  .features-list li {
-    font-size: 0.9rem;
-  }
-  
-  .value-card {
-    padding: 25px 15px;
-  }
-  
-  .value-icon {
-    width: 60px;
-    height: 60px;
-    font-size: 1.5rem;
-  }
-  
-  .achievements-grid {
-    grid-template-columns: 1fr;
-    gap: 15px;
-  }
-  
+
   .achievement-item h3 {
-    font-size: 2.5rem;
+    font-size: 2rem;
   }
 }

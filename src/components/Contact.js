@@ -54,19 +54,19 @@ const Contact = () => {
     {
       icon: <FaPhone />,
       title: "Phone",
-      details: ["+1 (555) 123-4567", "+1 (555) 987-6543"],
+      details: ["+91 88645 63230 ", "+91 88654 63230"],
       color: "#2ECC71"
     },
     {
       icon: <FaEnvelope />,
       title: "Email",
-      details: ["info@smartbinx.com", "support@smartbinx.com"],
+      details: ["smartbinx@gmail.com", "support@smartbinx.com"],
       color: "#3498DB"
     },
     {
       icon: <FaMapMarkerAlt />,
       title: "Address",
-      details: ["123 Green Street", "Eco City, EC 12345"],
+      details: ["Lokmanya Tilak college of Engineering,Navi Mumbai, Maharashtra, India"],
       color: "#E74C3C"
     },
     {
